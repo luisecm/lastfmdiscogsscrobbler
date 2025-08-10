@@ -26,7 +26,7 @@ A modern web application that automatically syncs your Discogs vinyl collection 
 1. **Clone the repository**
 
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/luisecm/lastfmdiscogsscrobbler.git
    ```
 
 2. **Install dependencies**
