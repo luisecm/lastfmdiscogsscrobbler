@@ -1,0 +1,38 @@
+{
+  "name": "scrobblerluis",
+  "version": "1.0.0",
+  "description": "A modern app that syncs your Discogs vinyl collection with Last.fm scrobbling",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "nodemon server/index.js",
+    "client:dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "keywords": [
+    "discogs",
+    "lastfm",
+    "scrobbling",
+    "vinyl",
+    "music"
+  ],
+  "author": "Luis Cardeña",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0",
+    "sqlite3": "^5.1.6",
+    "ws": "^8.14.2",
+    "node-cron": "^3.0.3",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "concurrently": "^8.2.2"
+  }
+}
